@@ -79,15 +79,11 @@ const FOUNDERS: TeamMemberView[] = [
   },
 ];
 
-const normalise = (n: string) =>
-  n.toLowerCase().replace(/[^a-z]/g, "");
-const isFounder = (name: string) => {
-  const key = normalise(name);
-  return FOUNDERS.some((f) => {
-    const fk = normalise(f.name);
-    return fk === key || fk.includes(key) || key.includes(fk);
-  });
-};
+// Sanity may spell a founder differently (e.g. "Victor Cobham", "Victor Nsa"),
+// so match on first name to avoid listing the same person twice.
+const firstName = (n: string) => n.trim().split(/\s+/)[0]?.toLowerCase() ?? "";
+const isFounder = (name: string) =>
+  FOUNDERS.some((f) => firstName(f.name) === firstName(name));
 
 const toView = (m: TeamMemberDoc): TeamMemberView => ({
   name: m.name,
