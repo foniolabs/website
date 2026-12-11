@@ -73,8 +73,8 @@ export function ProductsPageContent({ products }: { products: ProductView[] }) {
     <div className="min-h-screen">
       <PageHero
         eyebrow="Our Products"
-        title={<>Products that <span className="text-gradient">change industries</span></>}
-        subtitle="We build products designed to solve real problems and create lasting impact — starting with Skoolbox, our offline-first AI learning platform."
+        title={<>Our products and <span className="text-gradient">white-label platforms</span></>}
+        subtitle="Software we build for schools and maritime companies, from our own products to white-label platforms in daily use."
       />
 
       {/* Products Grid */}
@@ -164,8 +164,8 @@ export function ProductsPageContent({ products }: { products: ProductView[] }) {
       </section>
 
       <PageCTA
-        title="Interested in our products?"
-        subtitle="Whether you want to partner, invest, or simply learn more — we'd love to connect."
+        title="Interested in a product or a custom build?"
+        subtitle="Tell us what you need. We will respond with a clear scope, timeline and price."
       >
         <Link href="/contact"><CTAPrimaryButton>Get in Touch</CTAPrimaryButton></Link>
         <Link href="/about"><CTASecondaryButton>About Fonio Labs</CTASecondaryButton></Link>

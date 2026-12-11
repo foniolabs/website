@@ -1,23 +1,50 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 const NAVY = "#001842";
 
 const products = [
   {
-    name: "Skoolbox",
-    tag: "EdTech",
+    name: "SkoolBox",
+    tag: "Education",
     tagColor: "text-orange-600",
     tagBg: "bg-orange-50 border-orange-100",
     logo: "/projects/skoolbox_logo.svg",
     url: "https://skoolbox.xyz",
     description:
-      "An offline-first learning platform with a built-in AI copilot tutor for junior and senior secondary students in underserved Nigerian communities. From JSS coursework to WAEC, NECO, and JAMB prep — no internet required.",
-    highlights: ["Offline-First Copilot Tutor", "JSS + WAEC / NECO / JAMB", "Runs on Low-Cost Laptops"],
-    status: "In Development",
-    statusColor: "bg-orange-500",
+      "Offline-first AI teaching and learning app for schools with unreliable internet: lesson planner, quiz builder with automatic grading and an AI tutor that works with no connection.",
+    highlights: ["Our product", "Offline AI"],
+    status: "Available",
+    statusColor: "bg-emerald-500",
+  },
+  {
+    name: "BlueBase",
+    tag: "Maritime",
+    tagColor: "text-blue-600",
+    tagBg: "bg-blue-50 border-blue-100",
+    logo: null,
+    url: "/portfolio",
+    description:
+      "White-label operations software for maritime companies: vessels, crew and compliance in one place, with each company's own branding and role-based access.",
+    highlights: ["Our product", "White-label"],
+    status: "In development",
+    statusColor: "bg-amber-500",
+  },
+  {
+    name: "SchoolLedgr and results",
+    tag: "School finance",
+    tagColor: "text-emerald-700",
+    tagBg: "bg-emerald-50 border-emerald-100",
+    logo: null,
+    url: "/portfolio",
+    description:
+      "School fees, payments and bank reconciliation, plus scores and report cards. In use at Firm Foundation & Dominion Academy and built to be branded for other schools.",
+    highlights: ["In use", "White-label"],
+    status: "In use",
+    statusColor: "bg-emerald-500",
   },
 ];
 
@@ -44,7 +71,7 @@ const Solutions = () => {
           >
             <span className="h-px w-8" style={{ background: "#0a6cff" }} />
             <span className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: "#0a6cff" }}>
-              Our Products
+              Our Work
             </span>
             <span className="h-px w-8" style={{ background: "#0a6cff" }} />
           </motion.div>
@@ -57,8 +84,8 @@ const Solutions = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            Products built for{" "}
-            <span className="text-gradient">real impact</span>
+            Software in use,{" "}
+            <span className="text-gradient">not on a roadmap</span>
           </motion.h2>
 
           <motion.p
@@ -69,16 +96,16 @@ const Solutions = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            From Web3 gaming to offline education — we build across industries, using AI and blockchain to solve problems that matter.
+            Platforms we have delivered for clients and products we build ourselves, across oil and gas, maritime, education and the public sector.
           </motion.p>
         </div>
 
         {/* Products */}
-        <div className="flex justify-center">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {products.map((product, index) => (
             <motion.div
               key={product.name}
-              className="bg-white rounded-2xl p-8 md:p-10 relative overflow-hidden group flex flex-col w-full max-w-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
+              className="bg-white rounded-2xl p-8 md:p-10 relative overflow-hidden group flex flex-col w-full transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
               style={{ border: `1px solid ${NAVY}12`, boxShadow: "0 8px 24px rgba(0,24,66,0.05)" }}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -102,13 +129,17 @@ const Solutions = () => {
                   className="w-16 h-16 mb-5 rounded-xl flex items-center justify-center p-2.5 bg-white"
                   style={{ border: `1px solid ${NAVY}12` }}
                 >
-                  <Image
-                    src={product.logo}
-                    alt={`${product.name} logo`}
-                    width={48}
-                    height={48}
-                    className="w-full h-full object-contain"
-                  />
+                  {product.logo ? (
+                    <Image
+                      src={product.logo}
+                      alt={`${product.name} logo`}
+                      width={48}
+                      height={48}
+                      className="w-full h-full object-contain"
+                    />
+                  ) : (
+                    <span className="text-2xl font-bold" style={{ color: NAVY }}>{product.name.charAt(0)}</span>
+                  )}
                 </div>
 
                 <h3 className="text-2xl font-bold mb-3" style={{ color: NAVY }}>{product.name}</h3>
@@ -131,12 +162,11 @@ const Solutions = () => {
 
                 <a
                   href={product.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  {...(product.url.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="text-sm font-semibold inline-flex items-center gap-2 hover:gap-3.5 transition-all duration-300 w-fit"
                   style={{ color: "#0a6cff" }}
                 >
-                  Visit Skoolbox
+                  {product.url.startsWith("http") ? `Visit ${product.name}` : "See it in the portfolio"}
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
@@ -144,6 +174,16 @@ const Solutions = () => {
               </div>
             </motion.div>
           ))}
+        </div>
+
+        <div className="text-center mt-14">
+          <Link
+            href="/portfolio"
+            className="inline-block px-8 py-3.5 rounded-lg font-semibold text-base text-white transition-transform duration-200 hover:-translate-y-0.5"
+            style={{ background: "#0a6cff" }}
+          >
+            View the full portfolio
+          </Link>
         </div>
       </div>
     </section>

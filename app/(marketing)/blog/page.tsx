@@ -7,7 +7,7 @@ import { BlogPageContent, type BlogPostView } from "./BlogPageContent";
 
 const TITLE = "Blog";
 const DESCRIPTION =
-  "News, product updates, and engineering notes from Fonio Labs — covering Web3, AI, education technology, and the products we're building.";
+  "News, product updates, and engineering notes from Fonio Labs — covering software engineering, AI, blockchain research and the systems we build in Nigeria.";
 const OG_IMAGE = `/api/og?title=${encodeURIComponent(TITLE)}&subtitle=${encodeURIComponent(DESCRIPTION)}&eyebrow=${encodeURIComponent("foniolabs.xyz")}`;
 
 export const metadata: Metadata = {

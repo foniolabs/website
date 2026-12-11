@@ -41,13 +41,14 @@ export async function GET() {
 
   const body = `# Fonio Labs
 
-> A Nigerian technology product studio building user-friendly tools and platforms across Web3, AI, gaming, education, and fintech.
+> A Nigerian software company and applied research studio building custom software, payments and AI tools for Nigerian organisations.
 
-Fonio Labs designs and ships its own products rather than taking client work. Flagship products include Skoolbox, an offline-first AI education platform for African schools, and Rabit Wallet, an embedded non-custodial Web3 wallet. The team is remote-first and based in Nigeria.
+Fonio Labs Limited (RC 8957498) researches, designs and builds software for companies, institutions and schools, and runs its own research in AI and blockchain. Clients can hire it for custom software built from the ground up, payments, maritime systems, education technology, websites and platforms, and software and hardware procurement. Every build includes staff training, documentation, handover and three months of defect correction. Own products include SkoolBox (offline AI for schools) and BlueBase (maritime operations). Client work includes Soroman Nigeria Limited, SchoolLedgr and a school results system. Offices in Jos and Abuja; three co-founders.
 
 ## Site
 
-${line("Home", "/", "Studio homepage")}
+${line("Home", "/", "Company homepage")}
+${line("Portfolio", "/portfolio", "Client platforms, institutional websites and own products")}
 ${line("XML sitemap", "/sitemap.xml", "Machine-readable list of all public URLs")}
 ${line("Robots policy", "/robots.txt", "Crawler allow/disallow rules")}
 
@@ -57,7 +58,7 @@ ${productLines || line("Products", "/products", "Full product lineup")}
 
 ## Company
 
-${line("About", "/about", "Studio story, mission, and quick facts")}
+${line("About", "/about", "Why we exist, mission, vision and values")}
 ${line("Team", "/team", "The people building Fonio Labs")}
 ${line("Contact", "/contact", "Get in touch")}
 

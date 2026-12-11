@@ -8,7 +8,7 @@ import { TeamPageContent, type TeamMemberView } from "./TeamPageContent";
 
 const TITLE = "Team";
 const DESCRIPTION =
-  "Meet the people building Fonio Labs — a remote-first team based in Nigeria, working across Web3, AI, and education technology.";
+  "Meet the three co-founders of Fonio Labs, a Nigerian software company and applied research studio based in Jos and Abuja.";
 const OG_IMAGE = `/api/og?title=${encodeURIComponent(TITLE)}&subtitle=${encodeURIComponent(DESCRIPTION)}&eyebrow=${encodeURIComponent("foniolabs.xyz")}`;
 
 export const metadata: Metadata = {

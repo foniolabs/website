@@ -22,14 +22,14 @@ const Footer = () => {
         {/* CTA */}
         <div className="text-center pb-16 mb-16 border-b border-white/10">
           <h3 className="text-3xl md:text-4xl font-bold mb-6">
-            Want to partner with us?
+            Ready to build something?
           </h3>
           <Link href="/contact">
             <button
               className="px-8 py-3.5 rounded-lg font-semibold text-base text-white transition-transform duration-200 hover:-translate-y-0.5"
               style={{ background: "#0a6cff" }}
             >
-              Contact us
+              Start a project
             </button>
           </Link>
         </div>
@@ -49,7 +49,7 @@ const Footer = () => {
               <h3 className="text-2xl font-bold">Fonio Labs</h3>
             </div>
             <p className="text-white/55 mb-6 leading-relaxed">
-              A technology product studio building across gaming, education, and fintech.
+              Nigerian software company and applied research studio. Custom software, payments and AI for Nigerian organisations.
             </p>
             <div className="flex gap-3">
               {socials.map(({ href, label, Icon }) => (
@@ -81,18 +81,18 @@ const Footer = () => {
                   rel="noopener noreferrer"
                   className="text-white/55 hover:text-white transition-colors"
                 >
-                  Skoolbox
+                  SkoolBox
                 </a>
               </li>
               <li>
-                <a
-                  href="https://rabitwallet.xyz"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-white/55 hover:text-white transition-colors"
-                >
-                  Rabit Wallet
-                </a>
+                <Link href="/portfolio" className="text-white/55 hover:text-white transition-colors">
+                  BlueBase
+                </Link>
+              </li>
+              <li>
+                <Link href="/portfolio" className="text-white/55 hover:text-white transition-colors">
+                  SchoolLedgr
+                </Link>
               </li>
             </ul>
           </div>

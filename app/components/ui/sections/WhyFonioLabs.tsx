@@ -2,32 +2,39 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { HiBeaker, HiUsers, HiLightBulb } from "react-icons/hi";
+import { HiShieldCheck, HiUsers, HiStar, HiLightningBolt } from "react-icons/hi";
 
 const NAVY = "#001842";
 
 const WhyFonioLabs = () => {
   const features = [
     {
-      title: "Problem-First Thinking",
+      title: "Professionalism",
       description:
-        "We start with real problems — not trends. Every product we build targets a gap that matters, validated by on-the-ground research before a line of code is written.",
-      Icon: HiBeaker,
+        "Clear scope, honest timelines, written agreements and respect for your time, data and people.",
+      Icon: HiShieldCheck,
       gradient: "linear-gradient(135deg, #0a6cff, #00daf2)",
     },
     {
-      title: "Built for Real Users",
+      title: "Customer service",
       description:
-        "Our products are designed for the people who need them most — from rural students with no internet access to crypto-native users in emerging markets.",
+        "We stay close to the people who use what we build. We train your staff, document the system and stay reachable after launch.",
       Icon: HiUsers,
       gradient: "linear-gradient(135deg, #001842, #0a6cff)",
     },
     {
-      title: "Ship Fast, Iterate Bold",
+      title: "Standard and excellence",
       description:
-        "We move quickly from idea to product. We build, launch, and improve in the open — using user feedback and data to shape every iteration.",
-      Icon: HiLightBulb,
+        "Work that is tested, reviewed and secure, and finished properly before it is handed over.",
+      Icon: HiStar,
       gradient: "linear-gradient(135deg, #00daf2, #0a6cff)",
+    },
+    {
+      title: "Efficiency",
+      description:
+        "Systems that run without breaks, so you spend less time on manual work and more on your business.",
+      Icon: HiLightningBolt,
+      gradient: "linear-gradient(135deg, #0a6cff, #001842)",
     },
   ];
 
@@ -56,7 +63,7 @@ const WhyFonioLabs = () => {
           >
             <span className="h-px w-8" style={{ background: "#0a6cff" }} />
             <span className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: "#0a6cff" }}>
-              Why Fonio Labs
+              Our Values
             </span>
             <span className="h-px w-8" style={{ background: "#0a6cff" }} />
           </motion.div>
@@ -69,8 +76,8 @@ const WhyFonioLabs = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            How we build at{" "}
-            <span className="text-gradient">Fonio Labs</span>
+            How we{" "}
+            <span className="text-gradient">work</span>
           </motion.h2>
 
           <motion.p
@@ -81,12 +88,12 @@ const WhyFonioLabs = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            A product studio is only as good as its principles. Here&apos;s what drives every product we build.
+            Four commitments shape every engagement, from the first conversation to long after go-live.
           </motion.p>
         </div>
 
         {/* Features Grid */}
-        <div className="grid md:grid-cols-3 gap-6 mb-20">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
@@ -131,23 +138,23 @@ const WhyFonioLabs = () => {
 
           <div className="relative z-10">
             <h3 className="text-3xl md:text-4xl font-bold mb-6">
-              Interested in what we&apos;re building?
+              Have a project in mind?
             </h3>
             <p className="text-lg md:text-xl text-white/80 mb-8 max-w-2xl mx-auto">
-              Whether you&apos;re a potential user, investor, or partner — we&apos;d love to connect and share what&apos;s coming next.
+              Tell us what is slowing your organisation down. We will respond with a clear scope, timeline and price before any work begins.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <Link href="/products">
+              <Link href="/portfolio">
                 <button
                   className="px-8 py-3.5 rounded-lg font-semibold text-base bg-white transition-transform duration-200 hover:-translate-y-0.5"
                   style={{ color: NAVY }}
                 >
-                  Explore Our Products
+                  See Our Portfolio
                 </button>
               </Link>
               <Link href="/contact">
                 <button className="px-8 py-3.5 rounded-lg font-semibold text-base text-white border border-white/40 hover:bg-white/10 transition-colors duration-200">
-                  Get In Touch
+                  Start a Project
                 </button>
               </Link>
             </div>

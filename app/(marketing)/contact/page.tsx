@@ -4,7 +4,7 @@ import { ContactPageContent } from "./ContactPageContent";
 
 const TITLE = "Contact";
 const DESCRIPTION =
-  "Get in touch with Fonio Labs — reach out about our products, partnerships, or working with our team.";
+  "Get in touch with Fonio Labs — tell us about your project, partnership or procurement needs.";
 const OG_IMAGE = `/api/og?title=${encodeURIComponent(TITLE)}&subtitle=${encodeURIComponent(DESCRIPTION)}&eyebrow=${encodeURIComponent("foniolabs.xyz")}`;
 
 export const metadata: Metadata = {

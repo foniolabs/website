@@ -4,7 +4,7 @@ import { AboutPageContent } from "./AboutPageContent";
 
 const TITLE = "About";
 const DESCRIPTION =
-  "Fonio Labs is a Nigerian technology product studio building tools that change industries — starting with education, powered by AI.";
+  "Fonio Labs is a Nigerian software company and applied research studio building custom software, payments and AI tools for Nigerian organisations.";
 const OG_IMAGE = `/api/og?title=${encodeURIComponent(TITLE)}&subtitle=${encodeURIComponent(DESCRIPTION)}&eyebrow=${encodeURIComponent("foniolabs.xyz")}`;
 
 export const metadata: Metadata = {

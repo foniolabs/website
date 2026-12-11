@@ -12,6 +12,9 @@ const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.foniolabs.xyz"
 ).replace(/\/+$/, "");
 
+const DESCRIPTION =
+  "Fonio Labs is a Nigerian software company and applied research studio. We build custom software, payments and AI systems for Nigerian organisations, and research AI and blockchain.";
+
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
   subsets: ["latin"],
@@ -31,19 +34,19 @@ export const metadata: Metadata = {
     template: "%s · Fonio Labs",
   },
   description:
-    "A research-driven studio building user-friendly tools and platforms across Web3, AI, gaming, education, and fintech.",
+    DESCRIPTION,
   applicationName: "Fonio Labs",
   authors: [{ name: "Fonio Labs" }],
   openGraph: {
     type: "website",
     siteName: "Fonio Labs",
     url: SITE_URL,
-    title: "Fonio Labs — Building the Future of Web3 & AI",
+    title: "Fonio Labs — Software, payments and applied AI research for Nigeria",
     description:
-      "A research-driven studio building user-friendly tools and platforms across Web3, AI, gaming, education, and fintech.",
+      DESCRIPTION,
     images: [
       {
-        url: "/api/og?title=Foniolabs&subtitle=Building+the+future+of+Web3+%26+AI",
+        url: "/api/og?title=Fonio+Labs&subtitle=Software%2C+payments+and+applied+AI+research+for+Nigerian+organisations",
         width: 1200,
         height: 630,
       },
@@ -53,9 +56,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Fonio Labs",
     description:
-      "A research-driven studio building user-friendly tools and platforms across Web3, AI, gaming, education, and fintech.",
+      DESCRIPTION,
     images: [
-      "/api/og?title=Foniolabs&subtitle=Building+the+future+of+Web3+%26+AI",
+      "/api/og?title=Fonio+Labs&subtitle=Software%2C+payments+and+applied+AI+research+for+Nigerian+organisations",
     ],
   },
   icons: {

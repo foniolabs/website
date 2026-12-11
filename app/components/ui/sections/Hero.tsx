@@ -13,15 +13,15 @@ const NAVY = "#001842";
 // Editable hero content. Kept here so copy changes stay in one place; ready
 // to be lifted into Sanity (siteSettings / a homepage singleton) later.
 const HERO = {
-  headlineLead: "We build products that",
-  headlineAccent: "change",
-  headlineTail: "industries",
+  headlineLead: "Software built around how",
+  headlineAccent: "Nigerian",
+  headlineTail: "organisations work",
   subheadline:
-    "Fonio Labs is a Nigerian technology studio on a mission to build products that change industries — starting with Skoolbox, our offline-first AI learning platform for African students.",
+    "Fonio Labs is a Nigerian software company and applied research studio. We design and build custom systems, payments and AI tools for companies, institutions and schools, from first idea to handover and support.",
   stats: [
-    { value: "1", label: "Flagship product in development" },
-    { value: "EdTech", label: "Where we're starting" },
-    { value: "Offline", label: "AI copilot, no internet needed" },
+    { value: "3", label: "Co-founders lead every project" },
+    { value: "3 mo", label: "Defect correction after launch" },
+    { value: "2", label: "Offices: Jos and Abuja" },
   ],
 };
 

@@ -26,7 +26,7 @@ export function TeamPageContent({ team }: { team: TeamMemberView[] }) {
       <PageHero
         eyebrow="Our Team"
         title={<>Meet the minds behind <span className="text-gradient">Fonio Labs</span></>}
-        subtitle="A passionate team building products that change industries."
+        subtitle="Three co-founders lead every project, supported by specialist subcontractors when a build needs extra capacity."
       />
 
       {/* Team Grid */}
@@ -146,7 +146,7 @@ export function TeamPageContent({ team }: { team: TeamMemberView[] }) {
               transition={{ duration: 0.8 }}
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Want to join our team?
+                Want to work with us?
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 We're always looking for talented, passionate individuals who
@@ -159,15 +159,13 @@ export function TeamPageContent({ team }: { team: TeamMemberView[] }) {
                 from you.
               </p>
               <div className="flex flex-wrap gap-4">
-                <button className="btn-primary text-base">
-                  View Open Positions
-                </button>
+                <a href="/contact"><button className="btn-primary text-base">Start a project</button></a>
                 <a href="/contact">
                   <button
                     className="px-8 py-3.5 rounded-lg font-semibold text-base transition-all duration-300 hover:-translate-y-0.5"
                     style={{ border: "1.5px solid #001842", color: "#001842" }}
                   >
-                    Get in Touch
+                    Get in touch
                   </button>
                 </a>
               </div>
@@ -202,33 +200,33 @@ export function TeamPageContent({ team }: { team: TeamMemberView[] }) {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">Our Culture</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">How we work</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              What it's like to work at Fonio Labs
+              The commitments behind every engagement
             </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 gap-8">
             {[
-              {
-                title: "Remote-First",
+               {
+                title: "Professionalism",
                 description:
-                  "Work from anywhere in the world. We believe in flexibility and trust our team to do great work regardless of location.",
+                  "Clear scope, honest timelines, written agreements and respect for our clients' time, data and people.",
               },
               {
-                title: "Learning & Growth",
+                title: "Customer service",
                 description:
-                  "Continuous learning is in our DNA. We provide resources, time, and support for professional development.",
+                  "We stay close to the people who use what we build. We train staff, document systems and stay reachable after launch.",
               },
               {
-                title: "Work-Life Balance",
+                title: "Standard and excellence",
                 description:
-                  "We're building for the long term, and that means taking care of our team. Flexible hours and unlimited PTO.",
+                  "Our work is tested, reviewed and secure, and finished properly before it is handed over.",
               },
               {
-                title: "Open Communication",
+                title: "Efficiency",
                 description:
-                  "Transparency and honest feedback are core to how we operate. Everyone's voice matters here.",
+                  "Systems that run effectively and without breaks, so clients spend less time on manual work.",
               },
             ].map((value, index) => (
               <motion.div

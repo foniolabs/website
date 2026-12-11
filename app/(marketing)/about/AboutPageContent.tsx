@@ -28,10 +28,10 @@ export function AboutPageContent() {
         eyebrow="About"
         title={
           <>
-            Building the future, one <span className="text-gradient">tool</span> at a time
+            Software built for <span className="text-gradient">local needs</span>
           </>
         }
-        subtitle="Fonio Labs is a Nigerian technology product studio on a mission to build products that change industries — starting with education, powered by AI."
+        subtitle="Fonio Labs is a Nigerian software company and applied research studio. We build custom systems, payments and AI tools for Nigerian organisations, and research AI and blockchain."
       />
 
       {/* Quick facts */}
@@ -39,8 +39,8 @@ export function AboutPageContent() {
         <div className="max-w-5xl mx-auto grid grid-cols-3 gap-4">
           {[
             { value: "2025", label: "Founded" },
-            { value: "Remote", label: "First team" },
-            { value: "Nigeria", label: "Built here, for the world" },
+            { value: "3", label: "Co-founders" },
+            { value: "Jos · Abuja", label: "Our offices" },
           ].map((f, i) => (
             <div key={f.label} className={`text-center ${i > 0 ? "pl-4" : ""}`} style={i > 0 ? { borderLeft: `1px solid ${NAVY}12` } : undefined}>
               <div className="text-3xl md:text-4xl font-bold text-gradient">{f.value}</div>
@@ -60,17 +60,18 @@ export function AboutPageContent() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: NAVY }}>Our Story</h2>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: NAVY }}>Why we exist</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Fonio Labs was founded with a clear mission: to build technology products
-                that solve real problems. We saw opportunities to create meaningful impact
-                through thoughtful product development — and set out to build them.
+                Many of the tools Nigerian organisations depend on were designed for other
+                markets. They assume different payment systems, different infrastructure and
+                different ways of working. Businesses end up on spreadsheets and manual checks,
+                or on foreign software that only half fits.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                We&apos;re a product studio — not an agency. We conceive, design, build,
-                and launch our own products. Each one is crafted to serve a specific
-                market need, combining cutting-edge technology with user-centered
-                design to deliver real value.
+                Fonio Labs was started to close that gap. We research, design and build
+                software for the organisations and industries we know first-hand, and run our
+                own research in AI and blockchain so that what we build for clients is informed
+                by real engineering depth.
               </p>
             </motion.div>
 
@@ -107,18 +108,16 @@ export function AboutPageContent() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: NAVY }}>Our Vision</h2>
+              <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: NAVY }}>Mission and vision</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                We envision a future where technology products built in Africa
-                compete on the global stage. Where innovation isn&apos;t limited by
-                geography, and where Nigerian-built platforms serve millions of
-                users worldwide.
+                <strong style={{ color: NAVY }}>Mission.</strong> To research and build
+                dependable software, from custom business systems to AI and blockchain tools,
+                that fits how Nigerian organisations actually work.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                With Skoolbox, our offline-first AI learning platform, we&apos;re
-                proving that world-class technology can come from anywhere. Each product
-                we launch is a step toward a more connected, empowered, and
-                innovative world.
+                <strong style={{ color: NAVY }}>Vision.</strong> To be a leading Nigerian
+                technology company at the frontier of locally relevant tools, trusted by
+                businesses, institutions and schools.
               </p>
             </motion.div>
           </div>
@@ -135,20 +134,18 @@ export function AboutPageContent() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: NAVY }}>Our Values</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ color: NAVY }}>Our values</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              The principles that guide everything we do
+              How we work, from the first conversation to long after go-live
             </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              { title: "Research-First", description: "Every decision we make is backed by thorough research and data. We don't build on assumptions—we build on evidence." },
-              { title: "User-Centric", description: "The user experience is at the heart of everything we create. Complex technology should feel simple and intuitive." },
-              { title: "Transparent", description: "We believe in building in public, sharing our learnings, and being open about our processes and decisions." },
-              { title: "Collaborative", description: "Great innovation happens when diverse minds come together. We actively seek partnerships and community input." },
-              { title: "Quality-Driven", description: "We never compromise on quality. Every line of code, every design decision is made with excellence in mind." },
-              { title: "Future-Focused", description: "We're not just solving today's problems—we're anticipating tomorrow's challenges and building solutions today." },
+            { [
+              { title: "Professionalism", description: "Clear scope, honest timelines, written agreements and respect for our clients' time, data and people." },
+              { title: "Customer service", description: "We stay close to the people who use what we build. We train staff, document systems and stay reachable after launch." },
+              { title: "Standard and excellence", description: "Our work is tested, reviewed and secure, and finished properly before it is handed over." },
+              { title: "Efficiency", description: "Systems that run effectively and without breaks, so clients spend less time on manual work and more on their business." },
             ].map((value, index) => (
               <motion.div
                 key={value.title}
@@ -168,11 +165,11 @@ export function AboutPageContent() {
       </section>
 
       <PageCTA
-        title="Want to join us on this journey?"
-        subtitle="We're always looking for talented individuals who share our vision and values."
+        title="Have a project in mind?"
+        subtitle="Tell us what is slowing your organisation down. We will respond with a clear scope, timeline and price before any work begins."
       >
-        <Link href="/team"><CTAPrimaryButton>Meet the Team</CTAPrimaryButton></Link>
-        <Link href="/contact"><CTASecondaryButton>Get in Touch</CTASecondaryButton></Link>
+        <Link href="/contact"><CTAPrimaryButton>Start a project</CTAPrimaryButton></Link>
+        <Link href="/portfolio"><CTASecondaryButton>See our portfolio</CTASecondaryButton></Link>
       </PageCTA>
     </div>
   );

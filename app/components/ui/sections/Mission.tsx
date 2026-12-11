@@ -7,19 +7,19 @@ const NAVY = "#001842";
 
 const pillars = [
   {
-    stat: "Multi",
-    title: "Industry Focus",
-    body: "Gaming, EdTech, Fintech, and beyond",
+    stat: "Build",
+    title: "Custom software and payments",
+    body: "Portals, dashboards, mobile apps and payment reconciliation, built from the ground up",
   },
   {
-    stat: "Africa",
-    title: "First, Global Always",
-    body: "Built from Nigeria for the world",
+    stat: "Research",
+    title: "AI and blockchain, applied",
+    body: "Offline AI, tokenisation and stablecoin payments, researched in-house",
   },
   {
-    stat: "Ship",
-    title: "Real Products, Real Impact",
-    body: "We build and launch — not just research",
+    stat: "Support",
+    title: "Training and three months of care",
+    body: "Staff training, documentation, handover and defect correction after launch",
   },
 ];
 
@@ -46,7 +46,7 @@ const Mission = () => {
           >
             <span className="h-px w-8" style={{ background: "#0a6cff" }} />
             <span className="text-xs font-semibold tracking-[0.2em] uppercase" style={{ color: "#0a6cff" }}>
-              Our Mission
+              Who We Are
             </span>
             <span className="h-px w-8" style={{ background: "#0a6cff" }} />
           </motion.div>
@@ -59,8 +59,8 @@ const Mission = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            Building technology that solves{" "}
-            <span className="text-gradient">real problems</span>
+            Local content, built for{" "}
+            <span className="text-gradient">local needs</span>
           </motion.h2>
 
           <motion.p
@@ -71,7 +71,7 @@ const Mission = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            Fonio Labs is a Nigerian technology studio. We build apps and platforms across industries — identifying high-impact problems and engineering products powered by AI, Web3, and modern software to solve them.
+            Many of the tools Nigerian organisations depend on were designed for other markets. Fonio Labs builds the software this market needs: custom systems, payments and AI tools for the industries we know first-hand, including maritime, oil and gas, and education.
           </motion.p>
 
           <motion.div
