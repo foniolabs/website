@@ -34,21 +34,19 @@ export function TeamPageContent({ team }: { team: TeamMemberView[] }) {
         <div className="max-w-7xl mx-auto">
           <div
             className={
-              team.length === 1
-                ? "flex justify-center"
-                : "grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+              "grid md:grid-cols-2 lg:grid-cols-3 gap-8"
             }
           >
             {team.map((member, index) => (
               <motion.div
                 key={member.name}
-                className="bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 group max-w-md"
+                className="bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 group"
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                <div className="relative h-96 overflow-hidden">
+                <div className="relative aspect-square overflow-hidden">
                   {member.imageUrl ? (
                     <Image
                       src={member.imageUrl}

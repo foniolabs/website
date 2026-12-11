@@ -39,6 +39,7 @@ const top: Entry[] = [
   u("/about", "weekly", 0.8),
   u("/team", "weekly", 0.6),
   u("/products", "weekly", 0.8),
+  u("/portfolio", "weekly", 0.8),
   u("/blog", "daily", 0.8),
   u("/contact", "monthly", 0.5),
   u("/case-studies/sanity-migration", "monthly", 0.4),

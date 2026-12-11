@@ -122,6 +122,7 @@ const Footer = () => {
             <ul className="space-y-3">
               {[
                 { href: "/products", label: "Products" },
+                { href: "/portfolio", label: "Portfolio" },
                 { href: "/blog", label: "Blog" },
                 { href: "/contact", label: "Contact" },
                 { href: "/privacy", label: "Privacy Policy" },

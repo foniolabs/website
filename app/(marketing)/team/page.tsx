@@ -48,22 +48,46 @@ type TeamMemberDoc = {
   order?: number;
 };
 
-// Fallback used when the Sanity dataset has no teamMember docs yet
-// (pre-migration state). Matches the founder data that used to be hardcoded
-// in the JSX. Deleted once the migration is run and Sanity is canonical.
-const FALLBACK: TeamMemberView[] = [
+// The founding team. Photos are bundled with the site so all three founders
+// always render, whatever the Sanity dataset holds. Sanity team members whose
+// name is not listed here are appended after the founders.
+const FOUNDERS: TeamMemberView[] = [
   {
     name: "Emmanuel Doji",
     role: "Founder & CEO",
-    bio: "Software Engineer and Systems Analyst with a degree in MIS. Passionate about making Web3 and AI accessible to everyone through user-friendly tools and innovative solutions.",
-    imageUrl: "/images/team/Founder.jpg",
+    bio: "Software engineer with more than five years in production web, desktop and fintech products. Leads engineering for SkoolBox and BlueBase, and earlier built a biometric registration system for seafarers and dockworkers at the Nigerian Maritime Administration and Safety Agency.",
+    imageUrl: "/images/team/emmanuel-doji.jpg",
     social: {
       github: "https://github.com/web3normad",
       linkedin: "https://ng.linkedin.com/in/emmanuel-doji",
       x: "https://x.com/emmanueldoji",
     },
   },
+  {
+    name: "Victor C. Nsa",
+    role: "Co-founder & CTO",
+    bio: "Technology operations leader with more than eight years running IT operations, infrastructure and security for enterprise and government organisations. Leads hosting, access management, recovery readiness and post-launch support.",
+    imageUrl: "/images/team/victor-nsa.jpg",
+    social: {},
+  },
+  {
+    name: "Tonze Bahago Doji",
+    role: "Co-founder & Chief of Partnerships and Public Sector Engagement",
+    bio: "Partnerships and public-sector engagement lead with experience in legal, government and media organisations. Owns client and partner relationships, institutional onboarding, and agency and procurement processes.",
+    imageUrl: "/images/team/tonze-bahago-doji.jpg",
+    social: {},
+  },
 ];
+
+const normalise = (n: string) =>
+  n.toLowerCase().replace(/[^a-z]/g, "");
+const isFounder = (name: string) => {
+  const key = normalise(name);
+  return FOUNDERS.some((f) => {
+    const fk = normalise(f.name);
+    return fk === key || fk.includes(key) || key.includes(fk);
+  });
+};
 
 const toView = (m: TeamMemberDoc): TeamMemberView => ({
   name: m.name,
@@ -80,6 +104,7 @@ export default async function TeamPage() {
     query: teamMembersQuery,
     tags: ["type:teamMember"],
   });
-  const team = docs?.length ? docs.map(toView) : FALLBACK;
+  const others = (docs ?? []).filter((d) => !isFounder(d.name)).map(toView);
+  const team = [...FOUNDERS, ...others];
   return <TeamPageContent team={team} />;
 }
