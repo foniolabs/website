@@ -12,7 +12,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="relative text-white py-20 px-6 md:px-12 lg:px-20 overflow-hidden" style={{ background: "#001842" }}>
+    <footer className="relative text-white pt-20 px-6 md:px-12 lg:px-20 overflow-hidden" style={{ background: "#001842" }}>
       {/* top accent line */}
       <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(to right, transparent, rgba(0,218,242,0.5), rgba(10,108,255,0.5), transparent)" }} />
       {/* soft brand glow */}
@@ -149,6 +149,25 @@ const Footer = () => {
           </p>
         </div>
       </div>
+
+      {/* Oversized wordmark bleeding off the bottom edge */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 1000 135"
+        className="block w-full mt-12 pointer-events-none select-none"
+      >
+        <text
+          x="500"
+          y="150"
+          textAnchor="middle"
+          textLength="990"
+          lengthAdjust="spacingAndGlyphs"
+          fill="rgba(255,255,255,0.07)"
+          style={{ fontFamily: "var(--font-space-grotesk), sans-serif", fontWeight: 300, fontSize: 188 }}
+        >
+          FONIO LABS
+        </text>
+      </svg>
     </footer>
   );
 };
