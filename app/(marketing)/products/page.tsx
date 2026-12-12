@@ -42,6 +42,7 @@ const PRODUCTS: ProductView[] = [
   {
     slug: "skoolbox",
     name: "SkoolBox",
+    logo: "/projects/skoolbox_logo.svg",
     tag: "Education",
     color: "#fb923c",
     description:
@@ -52,6 +53,7 @@ const PRODUCTS: ProductView[] = [
   {
     slug: null,
     name: "BlueBase",
+    logo: "/projects/bluebase_logo.svg",
     tag: "Maritime",
     color: "#0a6cff",
     description:
@@ -62,6 +64,7 @@ const PRODUCTS: ProductView[] = [
   {
     slug: null,
     name: "SchoolLedgr",
+    logo: "/projects/schoolledgr_logo.svg",
     tag: "School finance",
     color: "#10b981",
     description:

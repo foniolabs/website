@@ -25,7 +25,7 @@ const products = [
     tag: "Maritime",
     tagColor: "text-blue-600",
     tagBg: "bg-blue-50 border-blue-100",
-    logo: null,
+    logo: "/projects/bluebase_logo.svg",
     url: "/portfolio",
     description:
       "White-label operations software for maritime companies: vessels, crew and compliance in one place, with each company's own branding and role-based access.",
@@ -38,7 +38,7 @@ const products = [
     tag: "School finance",
     tagColor: "text-emerald-700",
     tagBg: "bg-emerald-50 border-emerald-100",
-    logo: null,
+    logo: "/projects/schoolledgr_logo.svg",
     url: "/portfolio",
     description:
       "School fees, payments and bank reconciliation, plus scores and report cards. In use at Firm Foundation & Dominion Academy and built to be branded for other schools.",

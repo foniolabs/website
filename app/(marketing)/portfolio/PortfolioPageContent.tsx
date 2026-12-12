@@ -19,6 +19,7 @@ type Project = {
   summary: string;
   points?: string[];
   image?: string;
+  logo?: string;
   imageAlt?: string;
   href?: string;
   hrefLabel?: string;
@@ -46,6 +47,7 @@ const FEATURED: Project = {
 const PRODUCTS: Project[] = [
   {
     name: "SkoolBox",
+    logo: "/projects/skoolbox_logo.svg",
     sector: "Education",
     kind: "Our product",
     status: "Available",
@@ -58,6 +60,7 @@ const PRODUCTS: Project[] = [
   },
   {
     name: "SchoolLedgr",
+    logo: "/projects/schoolledgr_logo.svg",
     sector: "Education · School finance",
     kind: "Client work",
     status: "In use",
@@ -82,6 +85,7 @@ const PRODUCTS: Project[] = [
   },
   {
     name: "BlueBase",
+    logo: "/projects/bluebase_logo.svg",
     sector: "Maritime",
     kind: "Our product",
     status: "In development",
@@ -227,7 +231,10 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       </div>
       <div className="p-6 md:p-8 flex-1 flex flex-col">
         <Tag project={project} />
-        <h3 className="text-2xl font-bold mb-3" style={{ color: "#001842" }}>
+        <h3 className="flex items-center gap-3 text-2xl font-bold mb-3" style={{ color: "#001842" }}>
+          {project.logo && (
+            <Image src={project.logo} alt="" width={40} height={40} className="w-10 h-10 object-contain" />
+          )}
           {project.name}
         </h3>
         <p className="text-gray-600 leading-relaxed">{project.summary}</p>

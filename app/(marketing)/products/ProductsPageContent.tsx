@@ -1,5 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
@@ -9,6 +10,7 @@ import { PageCTA, CTAPrimaryButton, CTASecondaryButton } from "@/app/components/
 export type ProductView = {
   slug: string | null;
   name: string;
+  logo?: string;
   tag: string;
   color: string;
   description: string;
@@ -103,6 +105,15 @@ export function ProductsPageContent({ products }: { products: ProductView[] }) {
                       {product.tag}
                     </span>
                   </div>
+                  {product.logo && (
+                    <Image
+                      src={product.logo}
+                      alt={`${product.name} logo`}
+                      width={64}
+                      height={64}
+                      className="w-16 h-16 object-contain mb-4"
+                    />
+                  )}
                   <h2 className="text-4xl md:text-5xl font-bold mb-6">
                     {product.slug ? (
                       <Link
