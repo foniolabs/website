@@ -41,7 +41,7 @@ const WhyFonioLabs = () => {
   return (
     <section
       className="relative py-28 md:py-32 px-6 md:px-12 lg:px-20 overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #ffffff 72%, #001842 100%)" }}
+      style={{ background: "#ffffff" }}
     >
       <div
         className="absolute inset-0 pointer-events-none"
