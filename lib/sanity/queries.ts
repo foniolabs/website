@@ -103,6 +103,11 @@ const sectionProjection = groq`{
   }
 }`;
 
+// Retired content still present in the dataset. Excluded from lists, routes,
+// sitemap and llms.txt; redirects for the old URLs are in next.config.ts.
+const RETIRED_POSTS = `!(slug.current in ["fonio-labs-story"])`;
+const RETIRED_PRODUCTS = `!(slug.current in ["rabit-wallet"])`;
+
 // ---- Singletons --------------------------------------------------------
 
 export const siteSettingsQuery = groq`*[_type == "siteSettings"][0]{
@@ -153,7 +158,7 @@ export const sitemapPagesQuery = groq`*[_type == "page" && defined(slug.current)
 
 // ---- Blog (posts) -----------------------------------------------------
 
-export const postsListQuery = groq`*[_type == "post" && defined(slug.current)] | order(publishedAt desc){
+export const postsListQuery = groq`*[_type == "post" && defined(slug.current) && ${RETIRED_POSTS}] | order(publishedAt desc){
   _id,
   title,
   "slug": slug.current,
@@ -190,13 +195,13 @@ export const postBySlugQuery = groq`*[_type == "post" && slug.current == $slug][
   "seo": seo ${seoProjection}
 }`;
 
-export const allPostSlugsQuery = groq`*[_type == "post" && defined(slug.current)][].slug.current`;
+export const allPostSlugsQuery = groq`*[_type == "post" && defined(slug.current) && ${RETIRED_POSTS}][].slug.current`;
 
-export const sitemapPostsQuery = groq`*[_type == "post" && defined(slug.current) && seo.noIndex != true]{ "slug": slug.current, "updatedAt": _updatedAt }`;
+export const sitemapPostsQuery = groq`*[_type == "post" && defined(slug.current) && ${RETIRED_POSTS} && seo.noIndex != true]{ "slug": slug.current, "updatedAt": _updatedAt }`;
 
 // ---- Products ---------------------------------------------------------
 
-export const productsListQuery = groq`*[_type == "product" && defined(slug.current)] | order(coalesce(order, 100) asc){
+export const productsListQuery = groq`*[_type == "product" && defined(slug.current) && ${RETIRED_PRODUCTS}] | order(coalesce(order, 100) asc){
   _id,
   name,
   "slug": slug.current,
@@ -219,9 +224,9 @@ export const productBySlugQuery = groq`*[_type == "product" && slug.current == $
   "seo": seo ${seoProjection}
 }`;
 
-export const allProductSlugsQuery = groq`*[_type == "product" && defined(slug.current)][].slug.current`;
+export const allProductSlugsQuery = groq`*[_type == "product" && defined(slug.current) && ${RETIRED_PRODUCTS}][].slug.current`;
 
-export const sitemapProductsQuery = groq`*[_type == "product" && defined(slug.current) && seo.noIndex != true]{ "slug": slug.current, "updatedAt": _updatedAt }`;
+export const sitemapProductsQuery = groq`*[_type == "product" && defined(slug.current) && ${RETIRED_PRODUCTS} && seo.noIndex != true]{ "slug": slug.current, "updatedAt": _updatedAt }`;
 
 // ---- Team -------------------------------------------------------------
 

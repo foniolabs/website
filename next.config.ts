@@ -54,6 +54,11 @@ const nextConfig: NextConfig = {
       { source: "/news/:slug", destination: "/blog/:slug", permanent: true },
       // Common misspelling / singular form of llms.txt
       { source: "/llm.txt", destination: "/llms.txt", permanent: true },
+      // Retired content and old CMS pages that still hold pre-2026 positioning.
+      { source: "/products/rabit-wallet", destination: "/products", permanent: false },
+      { source: "/blog/fonio-labs-story", destination: "/blog", permanent: false },
+      { source: "/p/about", destination: "/about", permanent: false },
+      { source: "/p/home", destination: "/", permanent: false },
       ...docs.map((r) => ({
         source: r.from,
         destination: r.to,

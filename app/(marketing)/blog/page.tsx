@@ -44,7 +44,6 @@ const TAG_COLOR: Record<string, string> = {
   Company: "#818cf8",
   Engineering: "#60a5fa",
   Design: "#f472b6",
-  "Futbol Fusion": "#34d399",
   Skoolbox: "#fb923c",
   Stacka: "#60a5fa",
 };
@@ -65,30 +64,12 @@ const formatDate = (iso?: string) => {
 const FALLBACK: BlogPostView[] = [
   {
     slug: null,
-    title: "Introducing Futbol Fusion — Web3 Meets Fantasy Sports",
-    excerpt:
-      "We're building a new kind of football gaming experience powered by blockchain. Here's what we're working on and why it matters.",
-    date: "Coming Soon",
-    tag: "Product",
-    color: "#34d399",
-  },
-  {
-    slug: null,
     title: "Why We're Building Skoolbox for African Schools",
     excerpt:
       "Education technology in Africa needs a different approach. Skoolbox is designed from the ground up for the realities of African classrooms.",
     date: "Coming Soon",
     tag: "Product",
     color: "#fb923c",
-  },
-  {
-    slug: null,
-    title: "The Fonio Labs Story — From Idea to Product Studio",
-    excerpt:
-      "How a passion for building technology products grew into a multi-industry studio tackling gaming, education, and fintech.",
-    date: "Coming Soon",
-    tag: "Company",
-    color: "#818cf8",
   },
 ];
 

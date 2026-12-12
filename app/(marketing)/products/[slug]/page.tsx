@@ -17,7 +17,6 @@ import {
 // product schema).
 const WEBSITE_BY_SLUG: Record<string, string> = {
   skoolbox: "https://skoolbox.xyz",
-  "rabit-wallet": "https://rabitwallet.xyz",
 };
 
 type ProductDoc = {

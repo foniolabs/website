@@ -139,11 +139,6 @@ const Footer = () => {
 
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 border-t border-white/10">
-          <div className="flex items-center gap-4 text-sm text-white/45">
-            <span>EN</span>
-            <span>|</span>
-            <span>CN</span>
-          </div>
 
           <p className="text-sm text-white/45 text-center">
             &copy; {new Date().getFullYear()} Fonio Labs. All rights reserved.
