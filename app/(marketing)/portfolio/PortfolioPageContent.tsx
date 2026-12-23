@@ -142,13 +142,15 @@ const WEBSITES: Project[] = [
     hrefLabel: "booking.acropolispark.com",
   },
   {
-    name: "OJ Solutions",
-    sector: "Business services",
+    name: "Kilographik Global Services",
+    sector: "Engineering and industrial services",
     kind: "Client work",
     summary:
-      "A technology and business-services website with newsletter sign-up, built to present the company's offering clearly.",
-    href: "https://ojsolutions.io/",
-    hrefLabel: "ojsolutions.io",
+      "A corporate website where clients can explore engineering, maintenance and procurement services, review past projects and contact the team about a new job.",
+    image: "/images/portfolio/kilographik.jpg",
+    imageAlt: "Kilographik Global Services homepage with engineers reviewing plans on site",
+    href: "https://kilographikservices.com/",
+    hrefLabel: "kilographikservices.com",
   },
 ];
 
